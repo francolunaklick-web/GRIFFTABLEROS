@@ -1,4 +1,4 @@
-Corrida: 26/11/2026 09:57:32
+Corrida: 01/12/2026 08:53:54
 
 ER OK: Estado de Resultado 01-2026.xlsx -> Enero 2026 (15374 afil, $ 414,610,785.10)
 ER OK: Estado de Resultado 02-2026.xlsx -> Febrero 2026 (14951 afil, $ 442,431,094.72)
@@ -16,7 +16,7 @@ CP OK: Planilla_Prestadores_03-2026.xlsx -> Marzo 2026 (324 fact, $ 344,300,866.
 CP OK: Planilla_Prestadores_04-2026.xlsx -> Abril 2026 (300 fact, $ 307,914,146.21)
 CP OK: Planilla_Prestadores_05-2026.xlsx -> Mayo 2026 (292 fact, $ 265,018,688.18)
 CP OK: Planilla_Prestadores_06-2026.xlsx -> Junio 2026 (263 fact, $ 311,803,903.68)
-CP OK: Planilla_Prestadores_07-2026.xlsx -> Julio 2026 (292 fact, $ 317,065,886.43)
+CP OK: Planilla_Prestadores_07-2026.xlsx -> Julio 2026 (292 fact, $ 309,018,041.30)
 CP OK: Planilla_Prestadores_07-2026_ANTERIOR.xlsx -> Julio 2026 (281 fact, $ 306,437,432.58)
 CP OK: Planilla_Prestadores_08-2026.xlsx -> Agosto 2026 (284 fact, $ 373,443,206.31)
 CP OK: Planilla_Prestadores_09-2026.xlsx -> Septiembre 2026 (280 fact, $ 377,436,881.47)
@@ -31,7 +31,7 @@ CV Mayo 2026: $ 2,835,841.31
 CV Junio 2026: $ 14,177,230.91
 CV Julio 2026: $ 6,895,271.37
 CV Agosto 2026: $ 5,349,118.87
-FB OK: 137 cheques pendientes, 0 sin clasificar
+FB OK: 129 cheques pendientes, 0 sin clasificar
 PERIODO 01-2026: ER $93,192,706 | CP $258,013,813
 PERIODO 02-2026: ER $89,249,441 | CP $294,156,377
 PERIODO 03-2026: ER $10,384,253 | CP $344,300,866
@@ -45,4 +45,4 @@ PERIODO 10-2026: ER $339,770,165 | CP --
 
 Excel generado: TABLERO_Resumen.xlsx
 
-Duracion: 8.7s
+Duracion: 8.0s
