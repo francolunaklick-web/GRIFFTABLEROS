@@ -1,4 +1,4 @@
-Corrida: 01/12/2026 08:53:44
+Corrida: 02/12/2026 13:54:34
 
 PLANILLA OK: Planilla_Prestadores_01-2026.xlsx -> 01-2026 (Enero) (238 fact, $ 258,013,813.48)
 PLANILLA OK: Planilla_Prestadores_02-2026.xlsx -> 02-2026 (Febrero) (240 fact, $ 294,156,377.08)
@@ -772,16 +772,16 @@ FACTURA DUPLICADA descartada: ARTRO S.A. CUIT 30623845881 factura 00006-00003458
 FACTURA DUPLICADA descartada: PABLO GABRIEL MIGLIERINI (MICAM) CUIT 20253634872 factura 00004-00000314 08-2026 (Agosto) (Planilla_Prestadores_08-2026.xlsx)
 FACTURA DUPLICADA descartada: PABLO GABRIEL MIGLIERINI (MICAM) CUIT 20253634872 factura 00004-00000315 08-2026 (Agosto) (Planilla_Prestadores_08-2026.xlsx)
 FACTURA DUPLICADA descartada: CLINICA CHUTRO S R L CUIT 30545996991 factura 00004-00006182 09-2026 (Septiembre) (Planilla_Prestadores_09-2026.xlsx)
-CHEQUES OK: ListadoChequesEmitidos - 2026-11-18T103304.726.csv (227 cheq, $ 831,276,851.24)
 CHEQUES OK: ListadoChequesEmitidos - 2026-11-26T095610.756.csv (219 cheq, $ 807,363,786.20)
 CHEQUES OK: ListadoChequesEmitidos - 2026-12-01T085236.710.csv (153 cheq, $ 584,770,780.26)
+CHEQUES OK: ListadoChequesEmitidos - 2026-12-02T135314.583.csv (157 cheq, $ 640,287,986.86)
 
 OPs: 520 prestador, 34 descartadas, 20 no cuadran
   OPs procesadas: 107 / a revisar: 413
 
-A VENCER: 126 cheques · $ 450,990,111.87
-  Imputado: $ 367,811,480.93
-  Sin asignar: $ 83,178,630.94 (18.4%)
-  Modos imputacion: {'ESTRICTO': 108, 'FUERA': 17, 'OP': 1}
+A VENCER: 110 cheques · $ 421,456,701.52
+  Imputado: $ 357,206,421.07
+  Sin asignar: $ 64,250,280.45 (15.2%)
+  Modos imputacion: {'ESTRICTO': 96, 'FUERA': 14}
 
-Duracion: 9.9s
+Duracion: 8.0s
