@@ -1,11 +1,11 @@
-Corrida: 02/12/2026 13:55:27
+Corrida: 14/12/2026 08:24:41
 
 SALDOS OK: saldos.csv (1 regs)
 CHEQUES OK: ListadoChequesEmitidos - 2026-11-26T095610.756.csv (219 cheq, $ 807,363,786.20)
 CHEQUES OK: ListadoChequesEmitidos - 2026-12-01T085236.710.csv (153 cheq, $ 584,770,780.26)
 CHEQUES OK: ListadoChequesEmitidos - 2026-12-02T135314.583.csv (157 cheq, $ 640,287,986.86)
   Estados: {'acreditado': 123, 'pendiente': 81, 'rechazado': 10, 'anulado': 9, 'en_proceso_deposito': 3}
-  Deficit primero: 2026-12-02 $ 17,998,161.03
+  Deficit primero: 2026-12-14 $ 39,200,803.02
   Ventanas excedente: 0
 
-Duracion: 1.5s
+Duracion: 1.4s
