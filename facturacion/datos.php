@@ -1,7 +1,7 @@
 <?php require_once '../auth_check.php'; header('Content-Type: application/javascript'); ?>
 // Auto-generado por actualizar.py - No editar manualmente
 window.DATOS = {
-  "timestamp": "2026-12-22 12:47",
+  "timestamp": "2026-12-22 13:30",
   "facturas": [
     {
       "fecha": "2026-05-01 00:00:00",
